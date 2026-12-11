@@ -8197,7 +8197,7 @@ Keterangan: Kunci telah diterima dan disimpan di lemari kunci Pos Satpam. Fasili
 
           currentTime={currentTime}
 
-
+          studentProfile={studentProfile}
 
         />
 
