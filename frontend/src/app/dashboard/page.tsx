@@ -514,7 +514,31 @@ const DASHBOARD_CCTV_MAP: Record<string, {
     nvrModel: "Hikvision NVR-116MH-C",
     lokasiDetail: "Teras Lantai 2 Gedung Biru - Selasar Terbuka",
   },
-  "belakang gedung biru": {
+  "l1r4 lab 1 thp (lab analisis)": {
+        ada: true,
+        port: 55414,
+        ip: "36.64.78.211",
+        ipLan: "172.16.6.4",
+        rtspUrl: "rtsp://admin:bismillah9x@36.64.78.211:55414/Streaming/Channels/102",
+        streamUrl: "/api/cctv/stream?cam=55414",
+        snapshotUrl: "/api/cctv/snapshot?cam=55414",
+        channel: "Ch 102 (Sub-Stream)",
+        nvrModel: "Hikvision NVR-116MH-C",
+        lokasiDetail: "Lab. THP 1 Gedung 1 (L1R4)"
+      },
+      "l2r3 ruang kelas": {
+        ada: true,
+        port: 55421,
+        ip: "36.64.78.211",
+        ipLan: "172.16.6.22",
+        rtspUrl: "rtsp://admin:bismillah9x@36.64.78.211:55421/Streaming/Channels/102",
+        streamUrl: "/api/cctv/stream?cam=55421",
+        snapshotUrl: "/api/cctv/snapshot?cam=55421",
+        channel: "Ch 102 (Sub-Stream)",
+        nvrModel: "Hikvision NVR-116MH-C",
+        lokasiDetail: "Lantai 2 Ruang 3 Gedung 1 (L2R3)"
+      },
+      "belakang gedung biru": {
     ada: true,
     port: 5545,
     ip: "36.64.78.211",
@@ -2146,7 +2170,7 @@ function RuangkuDashboardContent() {
 
 
 
-    const savedTheme = localStorage.getItem("mahalab_theme");
+    const savedTheme = localStorage.getItem("IzinLab_theme");
 
 
 
@@ -2182,7 +2206,7 @@ function RuangkuDashboardContent() {
 
 
 
-      localStorage.setItem("mahalab_theme", next ? "dark" : "light");
+      localStorage.setItem("IzinLab_theme", next ? "dark" : "light");
 
 
 
@@ -2727,7 +2751,7 @@ function RuangkuDashboardContent() {
 
 
 
-              pengirim: "WhatsApp Gateway MahaLab UNS",
+              pengirim: "WhatsApp Gateway IzinLab UNS",
 
 
 
@@ -2839,7 +2863,7 @@ function RuangkuDashboardContent() {
 
 
 
-      localStorage.setItem("mahalab_permohonan_list", JSON.stringify(permohonanList));
+      localStorage.setItem("IzinLab_permohonan_list", JSON.stringify(permohonanList));
 
 
 
@@ -2867,7 +2891,7 @@ function RuangkuDashboardContent() {
 
 
 
-      localStorage.setItem("mahalab_wa_logs", JSON.stringify(waLogs));
+      localStorage.setItem("IzinLab_wa_logs", JSON.stringify(waLogs));
 
 
 
@@ -5943,7 +5967,7 @@ https://ruangku.unsmadiun.id/dashboard
 
 
 
-_Sistem MahaLab PASS - PSDKU UNS Kampus Madiun_`;
+_Sistem IzinLab PASS - PSDKU UNS Kampus Madiun_`;
 
 
 
@@ -6499,7 +6523,7 @@ https://ruangku.unsmadiun.id/surat/${item.noTiket}
 
 
 
-*Sistem MahaLab PASS - PSDKU UNS Kampus Caruban Madiun*`;
+*Sistem IzinLab PASS - PSDKU UNS Kampus Caruban Madiun*`;
 
 
 
@@ -6667,7 +6691,7 @@ Dokumen telah dibubuhi Tanda Tangan Elektronik (TTE) dan Barcode Gate Pass resmi
 
 
 
-_Sistem MahaLab PASS - PSDKU UNS Madiun_`;
+_Sistem IzinLab PASS - PSDKU UNS Madiun_`;
 
 
 
@@ -7595,7 +7619,7 @@ Terima kasih telah mematuhi SOP serta menjaga kebersihan dan keamanan fasilitas 
 
 
 
-_Sistem MahaLab PASS - PSDKU UNS Kampus Caruban Madiun_`;
+_Sistem IzinLab PASS - PSDKU UNS Kampus Caruban Madiun_`;
 
 
 
@@ -8655,7 +8679,7 @@ Keterangan: Kunci telah diterima dan disimpan di lemari kunci Pos Satpam. Fasili
 
 
 
-                          : `Pusat Kendali Administrasi Sistem — MahaLab PASS`}
+                          : `Pusat Kendali Administrasi Sistem — IzinLab PASS`}
 
 
 
